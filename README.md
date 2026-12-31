@@ -6,44 +6,65 @@
   </picture>
 </div>
 
-<br />
+<p align="center">
+  <img src="./assets/dots-divider.svg" alt="" width="100%" />
+</p>
 
-Student &amp; AI developer focused on machine learning, LLM fine-tuning (`LoRA` / `PEFT`), and building practical, privacy-first software in Python and TypeScript. I enjoy turning research ideas into clean, testable tools you can actually run and inspect.
+<p align="center">
+  Student &amp; AI developer building <strong>local-first developer tools</strong>, <strong>AI agent security guards</strong>, and <strong>practical ML systems</strong> in TypeScript, Python, and Go.
+</p>
 
----
+<div align="center">
+
+### 🎬 Repository Walkthrough Reel
+
+<a href="https://github.com/KRISHNA-MANOHAR123?tab=repositories">
+  <img src="./assets/repos-reel-dark.svg" alt="Animated walkthrough of Krishna Manohar's featured GitHub repositories" width="100%" />
+</a>
+
+<sub>Auto-playing 20-second visual tour: <code>diffguard-ai</code> · <code>ClueLens</code> · <code>ClipPolish</code> · <code>bytex-alpha-guard</code> · <code>BreachClock</code></sub>
+
+</div>
+
+<p align="center">
+  <img src="./assets/dots-divider.svg" alt="" width="100%" />
+</p>
 
 ### Featured Projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[ClueLens](https://github.com/KRISHNA-MANOHAR123/ClueLens)** | Exam reasoning coach comparing Base vs. LoRA fine-tuned `Qwen3-1.7B` side-by-side with interactive clue ablation, spaced repetition, and JSONL fine-tuning exports. | `Python` · `PEFT/LoRA` · `TypeScript` · `React` |
+| **[diffguard-ai](https://github.com/KRISHNA-MANOHAR123/diffguard-ai)** · [Live](https://krishna-manohar123.github.io/diffguard-ai/) | Zero-dependency safety, secret, test-integrity, and scope guard for AI coding agents (`101/101` tests passing). | `TypeScript` · `0 deps` · `MIT` |
+| **[ClueLens](https://github.com/KRISHNA-MANOHAR123/ClueLens)** | Exam reasoning coach comparing Base vs. LoRA fine-tuned `Qwen3-1.7B` side-by-side with interactive clue ablation. | `Python` · `PEFT/LoRA` · `React` |
+| **[ClipPolish](https://github.com/KRISHNA-MANOHAR123/clippolish)** | Zero-install, 100% client-side browser demo studio and local video editor with zero uploads and zero watermarks. | `TypeScript` · `Web` · `MIT` |
+| **[bytex-alpha-guard](https://github.com/KRISHNA-MANOHAR123/bytex-alpha-guard)** | Deterministic backtesting, execution-reality simulator & Kupiec VaR audit workbench anchored on Stellar Testnet. | `HTML` · `Stellar` · `Quant` |
 | **[BreachClock](https://github.com/KRISHNA-MANOHAR123/BreachClock)** | DPDP India 72-hour data protection and breach response copilot. | `TypeScript` · `AI Copilot` · `MIT` |
-| **[ClipPolish](https://github.com/KRISHNA-MANOHAR123/clippolish)** | Zero-install, 100% client-side browser demo studio and local video editor with zero uploads and zero watermarks. | `TypeScript` · `Client-Side Web` · `MIT` |
+| **[stellar-orbit-escrow](https://github.com/KRISHNA-MANOHAR123/stellar-orbit-escrow)** | Programmable Soroban milestone escrow workbench & Rust contract for Stellar Hacks: Full Orbit. | `Rust` · `Soroban` · `Web` |
 
----
+<p align="center">
+  <img src="./assets/dots-divider.svg" alt="" width="100%" />
+</p>
 
-### AI/ML &amp; Engineering Toolkit
+### Recent Open-Source Contributions
 
-**Core AI/ML**
+- **Merged:** [`meta/astryx#15674`](https://github.com/meta/astryx/pull/15674) — Enforce strict `rgb()` syntax and clamp/round `formatColor` alpha
+- **Merged:** [`dagucloud/dagu#5912`](https://github.com/dagucloud/dagu/pull/5912) — Allow recording commands to take YAML-named DAGs
+- **Merged:** [`meta/hyperion#320`](https://github.com/meta/hyperion/pull/320) — Resolve immediately when `targetCount` is `0`
+- **Active PRs:** [`skudra-go/ant#867`](https://github.com/skudra-go/ant/pull/867) · [`#868`](https://github.com/skudra-go/ant/pull/868) · [`#869`](https://github.com/skudra-go/ant/pull/869)
 
-![Python](https://img.shields.io/badge/Python-4F46E5?style=flat-square&logo=python&logoColor=white&labelColor=0F172A)
-![PyTorch](https://img.shields.io/badge/PyTorch-0891B2?style=flat-square&logo=pytorch&logoColor=white&labelColor=0F172A)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-4F46E5?style=flat-square&logo=scikitlearn&logoColor=white&labelColor=0F172A)
-![Pandas](https://img.shields.io/badge/Pandas-0891B2?style=flat-square&logo=pandas&logoColor=white&labelColor=0F172A)
-![NumPy](https://img.shields.io/badge/NumPy-4F46E5?style=flat-square&logo=numpy&logoColor=white&labelColor=0F172A)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0891B2?style=flat-square&logo=huggingface&logoColor=white&labelColor=0F172A)
+<p align="center">
+  <img src="./assets/dots-divider.svg" alt="" width="100%" />
+</p>
 
-**Engineering**
+### Toolkit
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0891B2?style=flat-square&logo=typescript&logoColor=white&labelColor=0F172A)
-![React](https://img.shields.io/badge/React-4F46E5?style=flat-square&logo=react&logoColor=white&labelColor=0F172A)
-![Node.js](https://img.shields.io/badge/Node.js-0891B2?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0F172A)
-![Git](https://img.shields.io/badge/Git-4F46E5?style=flat-square&logo=git&logoColor=white&labelColor=0F172A)
-
----
-
-### Currently Exploring
-
-- Machine learning fundamentals, deep learning architectures, and rigorous model evaluation
-- Parameter-efficient fine-tuning (`LoRA` / `PEFT`) and structured reasoning workflows
-- Shipping lightweight, local-first AI &amp; developer tools
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-0891B2?style=flat-square&logo=typescript&logoColor=white&labelColor=0F172A" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-4F46E5?style=flat-square&logo=python&logoColor=white&labelColor=0F172A" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-0891B2?style=flat-square&logo=go&logoColor=white&labelColor=0F172A" alt="Go" />
+  <img src="https://img.shields.io/badge/PyTorch-4F46E5?style=flat-square&logo=pytorch&logoColor=white&labelColor=0F172A" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-0891B2?style=flat-square&logo=huggingface&logoColor=white&labelColor=0F172A" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/React-4F46E5?style=flat-square&logo=react&logoColor=white&labelColor=0F172A" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-0891B2?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0F172A" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Git-4F46E5?style=flat-square&logo=git&logoColor=white&labelColor=0F172A" alt="Git" />
+</p>

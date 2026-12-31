@@ -1,0 +1,179 @@
+<svg width="900" height="320" viewBox="0 0 900 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated Repository Showcase Reel — Krishna Manohar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B19" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#131C3A" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 80) scale(280 180)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(160 250) scale(260 160)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#475569" fill-opacity="0.45" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="900" height="320" rx="18" />
+    </clipPath>
+    <style>
+      .scene { opacity: 0; animation: cycle 20s ease-in-out infinite; }
+      .s1 { animation-delay: 0s; }
+      .s2 { animation-delay: 4s; }
+      .s3 { animation-delay: 8s; }
+      .s4 { animation-delay: 12s; }
+      .s5 { animation-delay: 16s; }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(8px); }
+        3%, 17% { opacity: 1; transform: translateY(0); }
+        20%, 100% { opacity: 0; transform: translateY(-8px); }
+      }
+      .twinkle { animation: blink 3.2s ease-in-out infinite; }
+      .t2 { animation-delay: 0.7s; }
+      .t3 { animation-delay: 1.4s; }
+      .t4 { animation-delay: 2.1s; }
+      @keyframes blink {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.95; }
+      }
+      .bar {
+        transform-origin: left center;
+        animation: progress 20s linear infinite;
+      }
+      @keyframes progress {
+        0% { transform: scaleX(0); }
+        100% { transform: scaleX(1); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="320" rx="18" fill="url(#bg)" />
+    <rect width="900" height="320" fill="url(#dotGrid)" />
+    <rect width="900" height="320" fill="url(#glow1)" />
+    <rect width="900" height="320" fill="url(#glow2)" />
+
+    <!-- Twinkling small ambient dots -->
+    <circle class="twinkle" cx="810" cy="48" r="2.2" fill="#22D3EE" />
+    <circle class="twinkle t2" cx="765" cy="96" r="1.8" fill="#818CF8" />
+    <circle class="twinkle t3" cx="842" cy="134" r="2" fill="#34D399" />
+    <circle class="twinkle t4" cx="695" cy="54" r="1.5" fill="#38BDF8" />
+    <circle class="twinkle t2" cx="725" cy="175" r="2.2" fill="#6366F1" />
+    <circle class="twinkle t3" cx="836" cy="212" r="1.6" fill="#22D3EE" />
+    <circle class="twinkle" cx="122" cy="266" r="1.8" fill="#818CF8" />
+    <circle class="twinkle t4" cx="68" cy="198" r="1.4" fill="#22D3EE" />
+    <circle class="twinkle t2" cx="248" cy="284" r="1.6" fill="#34D399" />
+
+    <!-- Top bar -->
+    <circle cx="34" cy="30" r="4.5" fill="#EF4444" fill-opacity="0.85" />
+    <circle cx="52" cy="30" r="4.5" fill="#F59E0B" fill-opacity="0.85" />
+    <circle cx="70" cy="30" r="4.5" fill="#10B981" fill-opacity="0.85" />
+    <text x="92" y="34" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="0.06em">KRISHNA-MANOHAR123 / REPOSITORY WALKTHROUGH</text>
+    <text x="866" y="34" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">● AUTO-REEL · 20s</text>
+    <line x1="28" y1="48" x2="872" y2="48" stroke="#334155" stroke-opacity="0.6" />
+
+    <!-- Scene 1: diffguard-ai -->
+    <g class="scene s1">
+      <rect x="44" y="76" width="128" height="24" rx="12" fill="#1E293B" stroke="#22D3EE" stroke-opacity="0.45" />
+      <text x="108" y="92" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="11">01 · SECURITY CLI</text>
+      <text x="44" y="148" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="40" font-weight="700">diffguard-ai</text>
+      <text x="44" y="182" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">Zero-dependency safety, secret, test-integrity, and scope guard</text>
+      <text x="44" y="206" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">that stops AI coding agents from faking passing builds.</text>
+      <rect x="44" y="232" width="110" height="28" rx="6" fill="#1E293B" /><text x="99" y="250" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, monospace" font-size="12">TypeScript</text>
+      <rect x="164" y="232" width="108" height="28" rx="6" fill="#1E293B" /><text x="218" y="250" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="12">0 runtime deps</text>
+      <rect x="282" y="232" width="126" height="28" rx="6" fill="#1E293B" /><text x="345" y="250" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="12">101/101 tests</text>
+      <rect x="610" y="96" width="246" height="156" rx="12" fill="#0B1120" stroke="#334155" />
+      <text x="628" y="122" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">$ dg scan --staged</text>
+      <text x="628" y="148" fill="#F87171" font-family="ui-monospace, monospace" font-size="11">FAIL  secret/aws-key</text>
+      <text x="628" y="168" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="11">WARN  test/skip-added</text>
+      <text x="628" y="188" fill="#F87171" font-family="ui-monospace, monospace" font-size="11">FAIL  scope/binary-diff</text>
+      <text x="628" y="220" fill="#34D399" font-family="ui-monospace, monospace" font-size="11">✓ Exit 1 — PR blocked</text>
+    </g>
+
+    <!-- Scene 2: ClueLens -->
+    <g class="scene s2">
+      <rect x="44" y="76" width="128" height="24" rx="12" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.55" />
+      <text x="108" y="92" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, monospace" font-size="11">02 · AI / ML LAB</text>
+      <text x="44" y="148" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="40" font-weight="700">ClueLens</text>
+      <text x="44" y="182" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">Exam reasoning coach comparing Base vs. LoRA fine-tuned</text>
+      <text x="44" y="206" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">Qwen3-1.7B side-by-side with clue ablation &amp; JSONL export.</text>
+      <rect x="44" y="232" width="84" height="28" rx="6" fill="#1E293B" /><text x="86" y="250" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, monospace" font-size="12">Python</text>
+      <rect x="138" y="232" width="108" height="28" rx="6" fill="#1E293B" /><text x="192" y="250" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="12">PEFT / LoRA</text>
+      <rect x="256" y="232" width="128" height="28" rx="6" fill="#1E293B" /><text x="320" y="250" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="12">TypeScript · React</text>
+      <rect x="610" y="96" width="246" height="156" rx="12" fill="#0B1120" stroke="#334155" />
+      <text x="628" y="124" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Model Comparison</text>
+      <text x="628" y="154" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11">Base Qwen3-1.7B  ······ 61%</text>
+      <text x="628" y="180" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="11">LoRA Fine-Tuned  ········ 88%</text>
+      <text x="628" y="218" fill="#A5B4FC" font-family="ui-monospace, monospace" font-size="11">Interactive clue ablation</text>
+    </g>
+
+    <!-- Scene 3: ClipPolish -->
+    <g class="scene s3">
+      <rect x="44" y="76" width="138" height="24" rx="12" fill="#1E293B" stroke="#34D399" stroke-opacity="0.55" />
+      <text x="113" y="92" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11">03 · LOCAL STUDIO</text>
+      <text x="44" y="148" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="40" font-weight="700">ClipPolish</text>
+      <text x="44" y="182" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">Zero-install, 100% client-side browser demo studio &amp; local</text>
+      <text x="44" y="206" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">video editor — zero uploads, zero watermarks, MIT licensed.</text>
+      <rect x="44" y="232" width="106" height="28" rx="6" fill="#1E293B" /><text x="97" y="250" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, monospace" font-size="12">TypeScript</text>
+      <rect x="160" y="232" width="122" height="28" rx="6" fill="#1E293B" /><text x="221" y="250" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="12">Client-Side Web</text>
+      <rect x="292" y="232" width="106" height="28" rx="6" fill="#1E293B" /><text x="345" y="250" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="12">Zero Uploads</text>
+      <rect x="610" y="96" width="246" height="156" rx="12" fill="#0B1120" stroke="#334155" />
+      <text x="628" y="124" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Privacy Guarantee</text>
+      <text x="628" y="156" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11">● Processed in browser</text>
+      <text x="628" y="182" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11">● No server upload</text>
+      <text x="628" y="208" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11">● Instant export · MIT</text>
+    </g>
+
+    <!-- Scene 4: bytex-alpha-guard -->
+    <g class="scene s4">
+      <rect x="44" y="76" width="144" height="24" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.55" />
+      <text x="116" y="92" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11">04 · QUANT / WEB3</text>
+      <text x="44" y="148" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="40" font-weight="700">bytex-alpha-guard</text>
+      <text x="44" y="182" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">Deterministic backtesting, execution-reality simulator &amp; Kupiec</text>
+      <text x="44" y="206" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">VaR audit workbench anchored on Stellar Testnet.</text>
+      <rect x="44" y="232" width="132" height="28" rx="6" fill="#1E293B" /><text x="110" y="250" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="12">Stellar Testnet</text>
+      <rect x="186" y="232" width="120" height="28" rx="6" fill="#1E293B" /><text x="246" y="250" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, monospace" font-size="12">Kupiec VaR</text>
+      <rect x="316" y="232" width="104" height="28" rx="6" fill="#1E293B" /><text x="368" y="250" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="12">Full Orbit</text>
+      <rect x="610" y="96" width="246" height="156" rx="12" fill="#0B1120" stroke="#334155" />
+      <text x="628" y="124" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Audit Workbench</text>
+      <text x="628" y="156" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11">✓ Deterministic replay</text>
+      <text x="628" y="182" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11">✓ Slippage &amp; fill model</text>
+      <text x="628" y="208" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11">✓ On-chain audit hash</text>
+    </g>
+
+    <!-- Scene 5: BreachClock -->
+    <g class="scene s5">
+      <rect x="44" y="76" width="144" height="24" rx="12" fill="#1E293B" stroke="#F59E0B" stroke-opacity="0.55" />
+      <text x="116" y="92" text-anchor="middle" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="11">05 · COMPLIANCE</text>
+      <text x="44" y="148" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="40" font-weight="700">BreachClock</text>
+      <text x="44" y="182" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">DPDP India 72-hour data protection &amp; breach response copilot</text>
+      <text x="44" y="206" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">built for fast, auditable incident triage and notification.</text>
+      <rect x="44" y="232" width="106" height="28" rx="6" fill="#1E293B" /><text x="97" y="250" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, monospace" font-size="12">TypeScript</text>
+      <rect x="160" y="232" width="118" height="28" rx="6" fill="#1E293B" /><text x="219" y="250" text-anchor="middle" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="12">DPDP 72h SLA</text>
+      <rect x="288" y="232" width="104" height="28" rx="6" fill="#1E293B" /><text x="340" y="250" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="12">AI Copilot</text>
+      <rect x="610" y="96" width="246" height="156" rx="12" fill="#0B1120" stroke="#334155" />
+      <text x="628" y="124" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Incident Timeline</text>
+      <text x="628" y="156" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="11">● T+00h  Detect &amp; scope</text>
+      <text x="628" y="182" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11">● T+24h  Evidence &amp; draft</text>
+      <text x="628" y="208" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11">● T+72h  Notify &amp; log</text>
+    </g>
+
+    <!-- Bottom timeline progress bar + chapter dots -->
+    <rect x="44" y="288" width="812" height="3" rx="1.5" fill="#1E293B" />
+    <rect class="bar" x="44" y="288" width="812" height="3" rx="1.5" fill="url(#accent)" />
+    <circle cx="44" cy="289.5" r="3" fill="#22D3EE" />
+    <circle cx="247" cy="289.5" r="3" fill="#6366F1" />
+    <circle cx="450" cy="289.5" r="3" fill="#34D399" />
+    <circle cx="653" cy="289.5" r="3" fill="#38BDF8" />
+    <circle cx="856" cy="289.5" r="3" fill="#F59E0B" />
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="318.5" rx="17.25" stroke="#334155" stroke-opacity="0.75" stroke-width="1.5" />
+</svg>
